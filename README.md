@@ -5,4 +5,4 @@ Each of these files includes random 10000 sentences from
 **rasho-mon** (Ryunosuke Akutagawa)
 **kokyo** (Lu Xun)
 
--# all novels are in the public domein
+all novels are in the public domein
